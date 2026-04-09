@@ -1,0 +1,17 @@
+# Java
+backend/target/
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# Env files
+backend/src/main/resources/application-local.properties
+
+# Node (frontend)
+frontend/node_modules/
